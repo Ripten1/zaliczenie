@@ -1,1 +1,1 @@
-# zaliczenie
+# zaliczenie Aleksander Hutyra Uniwersytet Pomorski w Słupsku
